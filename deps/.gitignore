@@ -1,0 +1,7 @@
+# Ignore all cloned dependencies
+BMAD-METHOD/
+spec-kit/
+
+# But keep this .gitignore and README
+!.gitignore
+!README.md

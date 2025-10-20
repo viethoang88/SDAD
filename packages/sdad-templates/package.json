@@ -1,0 +1,48 @@
+{
+  "name": "@aigentdeck/sdad-templates",
+  "version": "1.0.0",
+  "description": "SDAD template system with adaptive phase weights and hooks",
+  "main": "dist/index.js",
+  "module": "dist/index.mjs",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "require": "./dist/index.js",
+      "import": "./dist/index.mjs",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch",
+    "type-check": "tsc --noEmit",
+    "lint": "eslint src",
+    "test": "vitest",
+    "test:coverage": "vitest --coverage"
+  },
+  "keywords": [
+    "sdad",
+    "templates",
+    "hooks",
+    "code-generation",
+    "scaffolding",
+    "project-template"
+  ],
+  "author": "aigentdeck",
+  "license": "MIT",
+  "dependencies": {
+    "commander": "^11.1.0",
+    "yaml": "^2.8.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "tsup": "^8.0.0",
+    "typescript": "^5.3.0",
+    "vitest": "^1.0.0"
+  },
+  "peerDependencies": {},
+  "files": [
+    "dist",
+    "README.md"
+  ]
+}
